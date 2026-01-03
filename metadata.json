@@ -1,0 +1,7 @@
+{
+  "name": "Dayflow HRMS",
+  "description": "A professional Human Resource Management System for digitizing onboarding, attendance, leave management, and payroll with AI-driven insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
